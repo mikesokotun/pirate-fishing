@@ -6,11 +6,15 @@
 
 # [⬇ Скачать последнюю версию для Android — APK](https://github.com/mikesokotun/pirate-fishing/releases/latest/download/Pirate-Fishing.apk)
 
-Сейчас доступна **1.40.0**. Ссылка сразу начинает скачивание.
+Сейчас доступна **1.41.0**. Ссылка сразу начинает скачивание.
 
 [Ссылка для друзей: скачать последнюю версию](https://github.com/mikesokotun/pirate-fishing/releases/latest/download/Pirate-Fishing.apk) · [Что нового](https://github.com/mikesokotun/pirate-fishing/releases/latest)
 
 Требуется **Android 6.0 или новее** с обновлённым Android System WebView. Скачайте APK на телефон и откройте файл. Если Android попросит, разрешите установку из браузера или файлового менеджера. Игра работает без интернета, рекламы и покупок. Релиз подписан для прямой установки.
+
+## Обновление 1.41.0
+
+- Обновлено окно сохранения имени после раунда.
 
 ## Обновление 1.40.0
 
